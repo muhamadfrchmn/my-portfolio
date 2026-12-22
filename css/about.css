@@ -1,0 +1,121 @@
+.section-heading {
+  margin-bottom: 48px;
+}
+.section-kicker {
+  color: var(--cyan);
+  margin-bottom: 15px;
+}
+.section-heading h2,
+.contact-panel h2 {
+  font-size: clamp(32px, 4vw, 46px);
+}
+.section-subtitle {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 14px;
+}
+.about-section {
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(16, 27, 45, 0.45),
+    transparent
+  );
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 80px;
+  align-items: center;
+}
+.about-mark {
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: radial-gradient(
+      circle at 50% 45%,
+      rgba(79, 140, 255, 0.18),
+      transparent 58%
+    ),
+    var(--bg-soft);
+  overflow: hidden;
+}
+.about-mark:before,
+.about-mark:after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(85, 214, 232, 0.12);
+  border-radius: 50%;
+}
+.about-mark:after {
+  width: 290px;
+  height: 290px;
+  border-color: rgba(79, 140, 255, 0.1);
+}
+.monogram {
+  font: 700 130px/0.9 var(--display);
+  letter-spacing: -12px;
+  color: #d9e7ff;
+  text-shadow: 0 0 55px rgba(79, 140, 255, 0.35);
+  z-index: 1;
+}
+.monogram span {
+  color: var(--cyan);
+}
+.about-mark-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 22px;
+  color: #6e83a2;
+  font: 700 9px/1.7 var(--font);
+  letter-spacing: 1.8px;
+}
+.about-copy h3 {
+  font-size: 24px;
+  line-height: 1.45;
+  letter-spacing: -0.7px;
+  max-width: 690px;
+}
+.about-copy p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 17px;
+  line-height: 1.9;
+}
+.about-facts {
+  display: flex;
+  gap: 38px;
+  padding: 27px 0;
+  margin-top: 15px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.about-facts div {
+  display: grid;
+  gap: 4px;
+}
+.fact-number {
+  font: 700 25px var(--display);
+  color: var(--cyan);
+}
+.fact-label {
+  color: var(--subtle);
+  font-size: 10px;
+}
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 25px;
+  color: #9fc4ff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.text-link:hover {
+  color: var(--cyan);
+}

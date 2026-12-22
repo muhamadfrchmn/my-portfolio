@@ -1,0 +1,68 @@
+/* Tombol, judul, dan teks yang dipakai berulang */
+.nav-cta svg,
+.button svg,
+.text-link svg,
+.project-link svg {
+  width: 16px;
+  height: 16px;
+}
+.eyebrow,
+.section-kicker,
+.meta-label,
+.project-type,
+.project-count,
+.visual-caption,
+.preview-label,
+.journey-date,
+.journey-status,
+.back-top {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  line-height: 1.12;
+  letter-spacing: -1.6px;
+}
+.gradient-text {
+  color: transparent;
+  background: linear-gradient(100deg, #72a7ff 10%, #65d7e7 52%, #a99bff 95%);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 9px;
+  padding: 13px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s,
+    background 0.25s;
+}
+.button:hover {
+  transform: translateY(-3px);
+}
+.button-primary {
+  color: #06101e;
+  background: linear-gradient(110deg, #74a8ff, #65d7e7);
+  box-shadow: 0 8px 28px rgba(79, 140, 255, 0.2);
+}
+.button-primary:hover {
+  box-shadow: 0 12px 35px rgba(79, 140, 255, 0.32);
+}
+.button-secondary {
+  color: var(--text);
+  border: 1px solid var(--line);
+  background: rgba(16, 27, 45, 0.5);
+}
+.button-secondary:hover {
+  border-color: rgba(79, 140, 255, 0.6);
+}

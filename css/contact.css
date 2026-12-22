@@ -1,0 +1,73 @@
+.contact-section {
+  padding-bottom: 35px;
+}
+.contact-panel {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 75px 25px 65px;
+  border: 1px solid rgba(104, 151, 231, 0.22);
+  border-radius: 20px;
+  background: linear-gradient(135deg, #111f35, #0d1728 65%, #14213b);
+}
+.contact-glow {
+  position: absolute;
+  width: 450px;
+  height: 300px;
+  left: 50%;
+  top: -210px;
+  transform: translateX(-50%);
+  background: rgba(79, 140, 255, 0.25);
+  filter: blur(80px);
+}
+.contact-panel > *:not(.contact-glow) {
+  position: relative;
+}
+.contact-panel h2 {
+  margin-top: 12px;
+}
+.contact-description {
+  color: var(--muted);
+  max-width: 480px;
+  margin: 18px auto 25px;
+  font-size: 13px;
+}
+.contact-button {
+  min-width: 145px;
+}
+.contact-decoration {
+  color: rgba(139, 166, 207, 0.2);
+  font: 700 9px var(--display);
+  letter-spacing: 3px;
+  margin-top: 45px;
+}
+.social-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 0 0;
+  color: var(--subtle);
+  font-size: 10px;
+}
+.social-links {
+  display: flex;
+  gap: 22px;
+}
+.social-links a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #9eacc2;
+  transition: color 0.2s;
+}
+.social-links a:hover {
+  color: var(--cyan);
+}
+.social-links svg {
+  width: 11px;
+}
+.back-top {
+  color: #9eacc2;
+  font-size: 8px;
+}

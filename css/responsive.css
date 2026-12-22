@@ -1,0 +1,253 @@
+@media (max-width: 900px) {
+  .section {
+    padding: 90px 0;
+  }
+  .hero {
+    min-height: auto;
+    padding-top: 145px;
+    padding-bottom: 100px;
+  }
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .hero-copy {
+    max-width: 680px;
+  }
+  .hero-visual {
+    min-height: 390px;
+  }
+  .code-card {
+    width: min(78%, 420px);
+  }
+  .about-grid {
+    gap: 35px;
+    grid-template-columns: 0.75fr 1.25fr;
+  }
+  .about-facts {
+    gap: 20px;
+  }
+  .journey-item {
+    grid-template-columns: 12px 105px 1fr;
+  }
+  .journey-status {
+    grid-column: 3;
+    justify-self: start;
+  }
+}
+@media (max-width: 650px) {
+  .container {
+    width: min(100% - 36px, var(--container));
+  }
+  .section {
+    padding: 76px 0;
+  }
+  .nav {
+    height: 68px;
+  }
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+  }
+  .menu-toggle svg {
+    width: 19px;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    padding: 18px 22px 22px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: rgba(8, 13, 24, 0.98);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .nav-link {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-cta {
+    justify-content: center;
+    margin-top: 15px;
+  }
+  .hero {
+    padding-top: 125px;
+    padding-bottom: 75px;
+  }
+  .hero h1 {
+    font-size: clamp(39px, 11vw, 56px);
+  }
+  .hero-intro {
+    font-size: 16px;
+  }
+  .hero-description {
+    font-size: 13px;
+  }
+  .hero-meta {
+    margin-top: 38px;
+    gap: 15px;
+  }
+  .hero-meta strong {
+    font-size: 10px;
+  }
+  .hero-visual {
+    min-height: 320px;
+  }
+  .code-card {
+    width: 88%;
+    transform: none;
+  }
+  .code-content {
+    font-size: 10px;
+    padding: 17px 6px;
+  }
+  .line-no {
+    width: 27px;
+    padding-right: 9px;
+  }
+  .orbit-a {
+    width: 300px;
+    height: 230px;
+  }
+  .orbit-b {
+    width: 340px;
+    height: 270px;
+  }
+  .chip-html {
+    left: -2px;
+    top: 20px;
+  }
+  .chip-css {
+    right: -2px;
+    top: 65px;
+  }
+  .chip-js {
+    right: 0;
+    bottom: 20px;
+  }
+  .floating-chip {
+    padding: 7px 9px;
+    font-size: 9px;
+  }
+  .scroll-cue {
+    display: none;
+  }
+  .section-heading {
+    margin-bottom: 32px;
+  }
+  .section-heading h2,
+  .contact-panel h2 {
+    font-size: 34px;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .about-mark {
+    min-height: 220px;
+  }
+  .monogram {
+    font-size: 100px;
+  }
+  .about-copy h3 {
+    font-size: 20px;
+  }
+  .about-copy p {
+    font-size: 13px;
+  }
+  .about-facts {
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .fact-number {
+    font-size: 21px;
+  }
+  .fact-label {
+    font-size: 9px;
+  }
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .skill-card {
+    min-height: auto;
+  }
+  .project-featured {
+    grid-column: auto;
+    display: block;
+  }
+  .project-featured .project-preview {
+    height: 220px;
+  }
+  .project-preview {
+    height: 215px;
+  }
+  .projects-heading {
+    align-items: start;
+    gap: 12px;
+    flex-direction: column;
+  }
+  .journey-item {
+    grid-template-columns: 10px 1fr;
+    gap: 10px 14px;
+  }
+  .journey-date {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .journey-content {
+    grid-column: 2;
+  }
+  .journey-status {
+    grid-column: 2;
+  }
+  .contact-panel {
+    padding: 60px 18px 45px;
+  }
+  .contact-panel h2 {
+    font-size: 31px;
+  }
+  .social-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+  }
+  .social-links {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+  .back-top {
+    align-self: flex-end;
+  }
+}
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 37px;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-meta {
+    gap: 10px;
+  }
+  .hero-meta strong {
+    font-size: 9px;
+  }
+  .code-content {
+    font-size: 9px;
+  }
+  .about-facts {
+    flex-wrap: wrap;
+  }
+}

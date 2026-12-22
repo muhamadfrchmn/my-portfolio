@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio personal Fauzi, Web Developer dan Frontend Developer."
+    />
+    <meta name="theme-color" content="#080d18" />
+    <title>Fauzi | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/skills.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/journey.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script src="https://unpkg.com/lucide@0.468.0"></script>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-noise" aria-hidden="true"></div>
+    <header class="header" id="top">
+      <nav class="nav container" aria-label="Navigasi utama">
+        <a class="brand" href="#home" aria-label="Fauzi, halaman utama"
+          ><span class="brand-mark">F.</span
+          ><span>fauzi<span class="brand-dot">.</span></span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Buka navigasi"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="#contact" class="nav-cta"
+            >Let's talk <i data-lucide="arrow-up-right"></i
+          ></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== HERO ===== -->
+      <section class="hero section" id="home">
+        <div class="hero-glow glow-one"></div>
+        <div class="hero-glow glow-two"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES
+            </div>
+            <p class="hero-intro">
+              Halo, saya <span class="accent-text">Fauzi</span>.
+            </p>
+            <h1>
+              Saya membangun<br /><span class="gradient-text"
+                >pengalaman digital</span
+              ><br />yang bermakna.
+            </h1>
+            <p class="hero-description">
+              Web Developer yang berfokus pada pembuatan website modern,
+              responsif, dan mudah digunakan. Saya mengubah ide menjadi
+              pengalaman digital melalui kode yang rapi dan desain yang terarah.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects"
+                >Lihat Proyek <i data-lucide="arrow-up-right"></i
+              ></a>
+              <a class="button button-secondary" href="#contact"
+                >Hubungi Saya <i data-lucide="mail"></i
+              ></a>
+            </div>
+            <div class="hero-meta">
+              <div>
+                <span class="meta-label">BERBASIS DI</span
+                ><strong>Indonesia</strong>
+              </div>
+              <div class="meta-divider"></div>
+              <div>
+                <span class="meta-label">FOKUS</span
+                ><strong>Frontend Development</strong>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual reveal reveal-delay">
+            <div class="visual-orbit orbit-a"></div>
+            <div class="visual-orbit orbit-b"></div>
+            <div class="code-card">
+              <div class="code-card-top">
+                <div class="window-dots"><b></b><b></b><b></b></div>
+                <span>developer.js</span><i data-lucide="ellipsis"></i>
+              </div>
+              <div class="code-content">
+                <div>
+                  <span class="line-no">01</span
+                  ><span class="code-purple">const</span> developer = {
+                </div>
+                <div>
+                  <span class="line-no">02</span>&nbsp;&nbsp;name:
+                  <span class="code-green">'Fauzi'</span>,
+                </div>
+                <div>
+                  <span class="line-no">03</span>&nbsp;&nbsp;role:
+                  <span class="code-green">'Frontend Developer'</span>,
+                </div>
+                <div><span class="line-no">04</span>&nbsp;&nbsp;skills: [</div>
+                <div>
+                  <span class="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span
+                    class="code-yellow"
+                    >'HTML'</span
+                  >, <span class="code-yellow">'CSS'</span>,
+                </div>
+                <div>
+                  <span class="line-no">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span
+                    class="code-yellow"
+                    >'JavaScript'</span
+                  >
+                </div>
+                <div><span class="line-no">07</span>&nbsp;&nbsp;],</div>
+                <div>
+                  <span class="line-no">08</span>&nbsp;&nbsp;loveToBuild:
+                  <span class="code-blue">true</span>
+                </div>
+                <div><span class="line-no">09</span>};</div>
+                <div class="code-cursor"></div>
+              </div>
+              <div class="code-card-bottom">
+                <span><i data-lucide="git-branch"></i> main</span
+                ><span
+                  ><i data-lucide="check-circle-2"></i> Ready to build</span
+                >
+              </div>
+            </div>
+            <div class="floating-chip chip-html">
+              <span class="chip-icon orange">5</span> HTML
+            </div>
+            <div class="floating-chip chip-css">
+              <span class="chip-icon blue">✳</span> CSS
+            </div>
+            <div class="floating-chip chip-js">
+              <span class="chip-icon yellow">JS</span> JavaScript
+            </div>
+            <div class="visual-caption">
+              <span class="caption-line"></span> DESIGN · DEVELOP · DEPLOY
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <!-- ===== TENTANG ===== -->
+      <section class="section about-section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">01 / ABOUT ME</p>
+            <h2>
+              Mengenal saya lebih <span class="gradient-text">dekat.</span>
+            </h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-mark reveal">
+              <div class="monogram">F<span>.</span></div>
+              <div class="about-mark-caption">
+                CURIOUS MIND.<br />CREATIVE BUILDER.
+              </div>
+            </div>
+            <div class="about-copy reveal">
+              <h3>
+                Halo! Saya Fauzi, seorang calon Frontend Developer yang senang
+                membangun sesuatu melalui teknologi web.
+              </h3>
+              <p>
+                Saya sedang mengembangkan kemampuan dalam HTML, CSS, dan
+                JavaScript. Saya tertarik pada antarmuka yang bersih, performa
+                website, serta pengalaman pengguna yang intuitif.
+              </p>
+              <p>
+                Bagi saya, setiap proyek adalah kesempatan untuk belajar,
+                bereksperimen, dan menghasilkan solusi digital yang bermanfaat.
+              </p>
+              <div class="about-facts">
+                <div>
+                  <span class="fact-number">03</span
+                  ><span class="fact-label">Teknologi utama</span>
+                </div>
+                <div>
+                  <span class="fact-number">∞</span
+                  ><span class="fact-label">Semangat belajar</span>
+                </div>
+                <div>
+                  <span class="fact-number">100%</span
+                  ><span class="fact-label">Komitmen berkembang</span>
+                </div>
+              </div>
+              <a class="text-link" href="#contact"
+                >Mari terhubung <i data-lucide="arrow-up-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== KEAHLIAN ===== -->
+      <section class="section skills-section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">02 / MY TOOLKIT</p>
+            <h2>
+              Teknologi yang saya <span class="gradient-text">gunakan.</span>
+            </h2>
+            <p class="section-subtitle">
+              Fondasi yang saya gunakan untuk membangun antarmuka web.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-icon html-icon">
+                <i data-lucide="code-2"></i>
+              </div>
+              <div class="skill-top">
+                <h3>HTML5</h3>
+                <span>01</span>
+              </div>
+              <p>
+                Menyusun struktur halaman web yang semantik, terorganisasi, dan
+                mudah diakses.
+              </p>
+              <div class="skill-tags">
+                <span>Semantic HTML</span><span>Accessibility</span>
+              </div>
+            </article>
+            <article class="skill-card reveal reveal-delay-1">
+              <div class="skill-icon css-icon">
+                <i data-lucide="palette"></i>
+              </div>
+              <div class="skill-top">
+                <h3>CSS3</h3>
+                <span>02</span>
+              </div>
+              <p>
+                Membangun tampilan responsif dengan layout modern, transisi, dan
+                animasi.
+              </p>
+              <div class="skill-tags">
+                <span>Flexbox</span><span>Grid</span><span>Responsive</span>
+              </div>
+            </article>
+            <article class="skill-card reveal reveal-delay-2">
+              <div class="skill-icon js-icon"><i data-lucide="braces"></i></div>
+              <div class="skill-top">
+                <h3>JavaScript</h3>
+                <span>03</span>
+              </div>
+              <p>
+                Menambahkan interaksi dan logika agar website terasa hidup dan
+                fungsional.
+              </p>
+              <div class="skill-tags">
+                <span>DOM</span><span>ES6+</span><span>Events</span>
+              </div>
+            </article>
+            <article class="skill-card tool-card reveal">
+              <div class="skill-icon tool-icon">
+                <i data-lucide="workflow"></i>
+              </div>
+              <div class="skill-top">
+                <h3>Tools & Workflow</h3>
+                <span>04</span>
+              </div>
+              <p>
+                Tools pendukung untuk menulis kode, mengelola versi, dan menguji
+                website.
+              </p>
+              <div class="skill-tags">
+                <span>VS Code</span><span>Git</span><span>GitHub</span
+                ><span>Chrome DevTools</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PROYEK: salin satu article untuk menambah proyek ===== -->
+      <section class="section projects-section" id="projects">
+        <div class="container">
+          <div class="section-heading projects-heading reveal">
+            <div>
+              <p class="section-kicker">03 / SELECTED WORK</p>
+              <h2>Proyek pilihan<span class="gradient-text">.</span></h2>
+            </div>
+            <span class="project-count">PORTFOLIO / 2026</span>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card project-featured reveal">
+              <div class="project-preview preview-dashboard">
+                <div class="mock-sidebar">
+                  <b>◈</b><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="mock-main">
+                  <div class="mock-top"><span>Overview</span><i></i></div>
+                  <div class="mock-stats"><b></b><b></b><b></b></div>
+                  <div class="mock-chart">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+                <span class="preview-label">PROJECT PREVIEW</span>
+              </div>
+              <div class="project-info">
+                <div>
+                  <span class="project-type">WEB APPLICATION</span>
+                  <h3>Dashboard Analytics</h3>
+                  <p>
+                    Dashboard ringkas untuk menyajikan data dan informasi secara
+                    terstruktur.
+                  </p>
+                </div>
+                <a
+                  class="project-link"
+                  href="#contact"
+                  aria-label="Tanyakan tentang Dashboard Analytics"
+                  ><i data-lucide="arrow-up-right"></i
+                ></a>
+              </div>
+              <div class="project-stack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </article>
+            <article class="project-card reveal reveal-delay-1">
+              <div class="project-preview preview-landing">
+                <div class="landing-window">
+                  <div class="landing-nav">
+                    <b>north.</b
+                    ><span>MENU&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</span>
+                  </div>
+                  <div class="landing-copy">
+                    <small>CREATIVE DIGITAL STUDIO</small
+                    ><strong>Ideas into<br /><em>reality.</em></strong
+                    ><i></i>
+                  </div>
+                  <div class="landing-shape"></div>
+                </div>
+                <span class="preview-label">PROJECT PREVIEW</span>
+              </div>
+              <div class="project-info">
+                <div>
+                  <span class="project-type">LANDING PAGE</span>
+                  <h3>Creative Landing Page</h3>
+                  <p>
+                    Landing page modern dengan fokus pada tipografi dan visual.
+                  </p>
+                </div>
+                <a
+                  class="project-link"
+                  href="#contact"
+                  aria-label="Tanyakan tentang Creative Landing Page"
+                  ><i data-lucide="arrow-up-right"></i
+                ></a>
+              </div>
+              <div class="project-stack">
+                <span>HTML</span><span>CSS</span><span>Responsive</span>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-preview preview-weather">
+                <div class="weather-ui">
+                  <div class="weather-location">
+                    BANDUNG, ID <i data-lucide="map-pin"></i>
+                  </div>
+                  <div class="weather-sun">☀</div>
+                  <strong>28°</strong><span>Partly cloudy</span>
+                  <div class="weather-bottom">
+                    <b>Humidity <small>68%</small></b
+                    ><b>Wind <small>12 km/h</small></b>
+                  </div>
+                </div>
+                <span class="preview-label">PROJECT PREVIEW</span>
+              </div>
+              <div class="project-info">
+                <div>
+                  <span class="project-type">INTERACTIVE WEBSITE</span>
+                  <h3>Weather App</h3>
+                  <p>
+                    Konsep aplikasi cuaca dengan tampilan sederhana dan
+                    informatif.
+                  </p>
+                </div>
+                <a
+                  class="project-link"
+                  href="#contact"
+                  aria-label="Tanyakan tentang Weather App"
+                  ><i data-lucide="arrow-up-right"></i
+                ></a>
+              </div>
+              <div class="project-stack">
+                <span>JavaScript</span><span>CSS</span><span>API concept</span>
+              </div>
+            </article>
+          </div>
+          <p class="project-note">
+            <i data-lucide="info"></i> Proyek di atas adalah contoh konsep
+            tampilan. Ganti dengan proyek asli setelah Kamu menyelesaikannya.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== PERJALANAN ===== -->
+      <section class="section journey-section" id="journey">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">04 / MY JOURNEY</p>
+            <h2>
+              Terus belajar, terus <span class="gradient-text">bertumbuh.</span>
+            </h2>
+          </div>
+          <div class="journey-list">
+            <div class="journey-item reveal">
+              <div class="journey-marker"></div>
+              <div class="journey-date">CURRENT FOCUS</div>
+              <div class="journey-content">
+                <h3>Frontend Development</h3>
+                <p>
+                  Membangun fondasi pengembangan web melalui HTML, CSS,
+                  JavaScript, responsive design, dan praktik Git.
+                </p>
+              </div>
+              <span class="journey-status">ONGOING</span>
+            </div>
+            <div class="journey-item reveal">
+              <div class="journey-marker"></div>
+              <div class="journey-date">NEXT STEP</div>
+              <div class="journey-content">
+                <h3>Modern Frontend Ecosystem</h3>
+                <p>
+                  Memperdalam JavaScript, memahami API, lalu melanjutkan ke
+                  framework frontend seperti React.
+                </p>
+              </div>
+              <span class="journey-status muted">PLANNED</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== KONTAK: ganti email dan tautan sosial ===== -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-panel reveal">
+            <div class="contact-glow"></div>
+            <p class="section-kicker">05 / GET IN TOUCH</p>
+            <h2>
+              Punya ide menarik?<br /><span class="gradient-text"
+                >Mari kita wujudkan.</span
+              >
+            </h2>
+            <p class="contact-description">
+              Terbuka untuk diskusi, kolaborasi, dan kesempatan baru di bidang
+              web development.
+            </p>
+            <a
+              class="button button-primary contact-button"
+              href="mailto:emailkamu@example.com"
+              >Kirim Email <i data-lucide="arrow-up-right"></i
+            ></a>
+            <div class="contact-decoration">LET'S BUILD SOMETHING GREAT.</div>
+          </div>
+          <div class="social-row">
+            <span
+              >© <span id="year"></span> Fauzi. Dibuat dengan semangat
+              belajar.</span
+            >
+            <div class="social-links">
+              <a href="https://github.com/" target="_blank" rel="noreferrer"
+                >GitHub <i data-lucide="arrow-up-right"></i></a
+              ><a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noreferrer"
+                >LinkedIn <i data-lucide="arrow-up-right"></i></a
+              ><a href="mailto:emailkamu@example.com"
+                >Email <i data-lucide="arrow-up-right"></i
+              ></a>
+            </div>
+            <a href="#top" class="back-top">BACK TO TOP ↑</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
